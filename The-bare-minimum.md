@@ -1,6 +1,6 @@
 With the following, you can create a `SublimePicker` initialized with current date, time & `DOES_NOT_REPEAT` recurrence option.
 
-### Listener Adapter
+**Listener Adapter**
 
 Create an instance of `SublimeListenerAdapter`:
 
@@ -20,7 +20,7 @@ Create an instance of `SublimeListenerAdapter`:
         }
     };
 
-### Picker
+**Picker**
 Inside a suitable method, initialize `SublimePicker`:
 
     SublimePicker mSublimePicker;
