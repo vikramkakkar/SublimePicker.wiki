@@ -23,6 +23,10 @@ Create an instance of `SublimeListenerAdapter`:
 ### Picker
 Inside a suitable method, initialize `SublimePicker`:
 
+    SublimePicker mSublimePicker;
+
+    ....
+
     mSublimePicker = (SublimePicker) findViewById(R.id.sublime_picker);
     // Passing `null` to apply default options
     mSublimePicker.initializePicker(null, mListener);
