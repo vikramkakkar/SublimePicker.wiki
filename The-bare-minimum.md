@@ -21,6 +21,7 @@ Create an instance of `SublimeListenerAdapter`:
     };
 
 **Picker**
+
 Inside a suitable method, initialize `SublimePicker`:
 
     SublimePicker mSublimePicker;
